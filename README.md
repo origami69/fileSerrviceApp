@@ -57,7 +57,7 @@ storage
 you will also have to create a certificate yourself since I used self signed certificates using mkcert
 here is an article on how to do that:
 
-https://dev.to/\_d7eb1c1703182e3ce1782/how-to-set-up-a-local-https-development-environment-in-2025-mkcert-guide-1h8c
+https://dev.to/_d7eb1c1703182e3ce1782/how-to-set-up-a-local-https-development-environment-in-2025-mkcert-guide-1h8c
 
 then you set file names within the back-end folder into KEY and CERT
 
