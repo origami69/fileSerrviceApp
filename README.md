@@ -93,8 +93,11 @@ FRONT END SETUP:
 You dont really need to do this part but if you want to make changes then do this before hand:
 
 cd front-end
+
 npm install
+
 npm run build
+
 npm run dev
 
 thats all you need to do.
