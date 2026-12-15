@@ -111,4 +111,6 @@ npm run dev
 
 thats all you need to do.
 
+video:
 
+https://drive.google.com/drive/u/1/folders/1QiwIt4GusNw6FUB9vNYVumeUcA-qxBuG
