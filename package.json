@@ -1,0 +1,25 @@
+{
+  "name": "personal-file-service",
+  "version": "1.0.0",
+  "description": "Express server with PostgreSQL, sessions, and file uploads",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.2",
+    "compression": "^1.8.1",
+    "connect-pg-simple": "^10.0.0",
+    "dotenv": "^18.0.10",
+    "express": "^5.1.0",
+    "express-rate-limit": "^8.7.6",
+    "express-session": "^1.18.2",
+    "express-validator": "^7.2.1",
+    "file-type": "^22.3.0",
+    "helmet": "^8.1.0",
+    "multer": "^2.0.2",
+    "pg": "^8.16.3"
+  }
+}
