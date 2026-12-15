@@ -1,0 +1,54 @@
+/* Reuse Login.css and only override styles inside the sign-up page. */
+.Login.SignUp {
+    min-width: 0;
+    box-sizing: border-box;
+    padding: 24px 16px;
+}
+
+.SignUp .signHolder {
+    width: 30rem;
+    max-width: 100%;
+}
+
+.SignUp .signIn {
+    width: 100%;
+}
+
+.SignUp .backAgain {
+    display: block;
+    width: fit-content;
+    margin: 1rem auto 0;
+    text-align: center;
+}
+
+/* Login.css sets the root font size to 6px on mobile.
+   Keep sign-up readable without changing the original login page. */
+@media (max-width: 739px) {
+    .Login.SignUp {
+        font-size: 16px;
+    }
+
+    .SignUp .signHolder {
+        width: 480px;
+    }
+
+    .SignUp .title {
+        font-size: 24px;
+        line-height: 1.2;
+        margin-bottom: 16px;
+    }
+
+    .SignUp input {
+        box-sizing: border-box;
+        font-size: 16px;
+        min-height: 32px;
+        margin-top: 16px;
+        margin-bottom: 16px;
+    }
+
+    .SignUp .backAgain {
+        font-size: 16px;
+        margin-top: 16px;
+        padding: 8px;
+    }
+}

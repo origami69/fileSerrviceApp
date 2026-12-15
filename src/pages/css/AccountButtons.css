@@ -1,0 +1,97 @@
+/* Matches Login.css without changing other buttons or inputs. */
+.accountButtons {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.accountLogoutForm {
+    display: inline-flex;
+    margin: 0;
+}
+
+.accountButton {
+    color: white;
+    background: #008060;
+    border-radius: 2px;
+    border: 0;
+    min-height: 32px;
+    padding: 8px 16px;
+    font-size: 14px;
+    transition: .75s;
+    cursor: pointer;
+}
+
+.accountButton:hover:not(:disabled) {
+    color: black;
+    background: white;
+}
+
+.accountButton:disabled {
+    opacity: .6;
+    cursor: wait;
+}
+
+.accountButton:focus-visible {
+    outline: 2px solid #86d8be;
+    outline-offset: 3px;
+}
+
+.accountCodePopup {
+    box-sizing: border-box;
+    width: 420px;
+    max-width: calc(100vw - 32px);
+    margin: auto;
+    padding: 24px;
+    border: 1px solid #414348;
+    border-radius: 2px;
+    color: white;
+    background: #212327;
+    font-size: 16px;
+    line-height: 1.4;
+}
+
+.accountCodePopup::backdrop {
+    background: rgba(0, 0, 0, .65);
+}
+
+.accountCodeTitle {
+    font-size: 24px;
+    margin: 0 0 16px;
+}
+
+.accountCodePopup p {
+    margin: 0 0 12px;
+}
+
+.accountCodeInput {
+    box-sizing: border-box;
+    width: 100%;
+    min-height: 36px;
+    padding: 8px;
+    margin: 4px 0 16px;
+    border: 0;
+    border-radius: 2px;
+    background: white;
+    color: black;
+    font: 16px monospace;
+}
+
+.accountCodeActions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.accountCodeActions .accountButton {
+    flex: 1;
+}
+
+.accountCodePopup .accountCopyStatus {
+    margin: 12px 0 0;
+}
+
+.accountCodeError {
+    color: #ff9999;
+}
