@@ -13,14 +13,23 @@ https://mkcert.org/
 here is the setup for my .env:
 
 DB_PASSWORD=
+
 DATABASE=
+
 PORT=
+
 USER=
+
 HOST=
+
 SESSION_SECRET=
+
 KEY='localhost+2-key.pem'
+
 CERT='localhost+2.pem'
+
 FILE_FOLDER=F:/fileStorage/files
+
 IMAGE_FOLDER=F:/fileStorage/images
 
 The Env is important since I use these variables to run my program, connect to database, and setup https
